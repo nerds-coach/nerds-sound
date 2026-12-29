@@ -1,0 +1,9 @@
+total 101692
+-rw-r--r-- 1 runner runner      421 Dec 29 18:06 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 46452769 Dec 29 18:06 soundcraft-0.21.0-macos-universal.dmg
+-rw-r--r-- 1 runner runner 27184513 Dec 29 18:06 soundcraft-0.21.0-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 20676608 Dec 29 18:06 soundcraft-0.21.0-windows-x64.msi
+-rw-r--r-- 1 runner runner  9809302 Dec 29 18:06 soundcraft-cli-0.21.0-macos-universal.zip
+17513 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-sound/releases/tag/untagged-d66295c8a9556fa75a89
+https://github.com/nerds-coach/nerds-sound/releases/tag/v0.21.0
